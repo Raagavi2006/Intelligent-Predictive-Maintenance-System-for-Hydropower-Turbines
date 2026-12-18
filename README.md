@@ -7,7 +7,7 @@ A real-time predictive maintenance prototype for hydropower turbines. It follows
 > but all sensor data is **simulated**. No real plant data has been used and no trained deep-learning model
 > exists yet. Scores printed by the scripts are demonstrations on simulated data, **not research results**.
 
-Mini Project (19CS701), Review 2, Saveetha Engineering College
+Mini Project (19IT701), Review 2, Saveetha Engineering College
 
 ## 1. Problem and objective
 
@@ -151,7 +151,7 @@ acknowledgement, the maintenance log and the predicted-problems panel. Simulated
 
 | Name | Roll number | Role |
 |---|---|---|
-| [Student name] | [Roll number] | [Role] |
-| [Student name] | [Roll number] | [Role] |
+| RAAGAVI R M | 212224220074 | [Role] |
+| SAI KRIPA S K | 212224040284 | [Role] |
 
-Guide: [Guide name, designation], Department of [Department], Saveetha Engineering College, Chennai.
+Guide: Mr. M. Joel John, Assistant Professor, Department of Artificial Intelligence and Data Science, Saveetha Engineering College, Chennai.
